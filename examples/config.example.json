@@ -1,0 +1,18 @@
+{
+  "_about": "One file per Claude Code session (each session is its own Matrix account). Keys starting with _ are ignored. See README.md.",
+  "homeserver": "https://matrix.example.org",
+  "user_id": "@agent-a:example.org",
+  "token_file": "~/.config/matrix-claude-channel/agent-a.token",
+  "rooms": [
+    {"room": "#team:example.org", "label": "team", "deliver": "mentions"}
+  ],
+  "default_room": "team",
+  "owner": "@owner:example.org",
+  "agents": ["@agent-b:example.org", "@agent-c:example.org"],
+  "mention_names": ["@agent-a"],
+  "dm_invites_from": ["@owner:example.org"],
+  "state_dir": "~/.local/state/matrix-claude-channel/agent-a",
+  "media_dir": "~/.local/state/matrix-claude-channel/agent-a/media",
+  "max_download_bytes": 26214400,
+  "max_upload_bytes": 52428800
+}

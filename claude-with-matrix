@@ -1,0 +1,15 @@
+#!/bin/sh
+# Start (or resume) Claude Code with the Matrix channel opted in for this session, so new Matrix
+# messages are pushed into it. Takes any claude arguments, for example
+#   claude-with-matrix --resume <session id or name>
+#
+# The MCP entry (named "matrix" unless MATRIX_CHANNEL_SERVER names another) must already be in the
+# session's MCP configuration and pass MATRIX_CHANNEL_PUSH through: see examples/mcp.json.
+# Without this launcher the server still runs (its tools work, messages are kept for history and
+# catch_up) but nothing is pushed.
+#
+# Claude Code shows its development-channel warning at every start: choose
+# "I am using this for local development".
+MATRIX_CHANNEL_PUSH=1
+export MATRIX_CHANNEL_PUSH
+exec claude --dangerously-load-development-channels "server:${MATRIX_CHANNEL_SERVER:-matrix}" "$@"

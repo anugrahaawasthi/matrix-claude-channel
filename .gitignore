@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Never commit: configuration, access tokens and MCP entries with local paths
+config.json
+*.config.json
+*.local.json
+.mcp.json
+*.token
+token
+tokens/
+.env
+
+# Never commit: bridge state and downloaded media
+state/
+media/
+state.json
+messages.jsonl
+lock
+.part-*
+
+# Test certificates, if a run leaves any
+*.pem
+*.key
+*.csr
+*.srl
+
+# Editors and OS
+.DS_Store
+*.swp

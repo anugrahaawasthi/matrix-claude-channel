@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "matrix": {
+      "command": "/usr/bin/python3",
+      "args": ["-I", "/ABSOLUTE/PATH/matrix-claude-channel/matrix_channel.py",
+               "--config", "/ABSOLUTE/PATH/.config/matrix-claude-channel/agent-a.json"],
+      "env": {
+        "MATRIX_CHANNEL_PUSH": "${MATRIX_CHANNEL_PUSH:-0}"
+      }
+    }
+  }
+}
