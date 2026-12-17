@@ -447,4 +447,4 @@ the code cites the section for each endpoint it uses.
 
 ## Licence
 
-All rights reserved; a licence has not been chosen yet. See [LICENSE](LICENSE).
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
